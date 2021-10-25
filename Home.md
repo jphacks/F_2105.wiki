@@ -29,3 +29,4 @@ Welcome to the F_2105 wiki!
 - [Gitコマンド早見表](https://qiita.com/kohga/items/dccf135b0af395f69144)
 - [GitHub – Pull Requestをレビュー【コメントの書き方と修正依頼】](https://howpon.com/6351)
 - [Flaskでソースの変更を検知して、Webアプリを自動リロードする[Python Tips]](https://www.sukerou.com/2018/11/flaskwebpython-tips.html)
+- [【Slack + GitHub連携】issueコメントやプルリク通知をチャンネルに流して開発効率を加速させる](https://zenn.dev/unsoluble_sugar/articles/298c9728e01819db9f50)
