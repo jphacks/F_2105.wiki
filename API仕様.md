@@ -1,0 +1,27 @@
+## GET
+- /api/communicate-torrap
+  - 逆オウム返し
+- /api/suggest-news
+  - 近日のニュースをニュースサイトから取り出して提示
+- /api/question-news
+  - 人事によって選ばれた近日のニュースを提示
+
+## POST
+- /api/save-news
+  - 選んだニュースを受信し保存する
+- /api/save-degree
+  - 興味があるニュースを登録
+- /api/set-room
+  - ルームの参加者を登録
+- /api/save-speech
+  - 参加者の発言を受信し保存
+- /api/set-news
+  - 登録参加者の興味に応じて初期のニュースを送信
+- /api/change-topic
+  - 興味に応じてニュースを変える
+- /api/set-names
+  - 参加者の名前を表示
+- /api/save-evaluation
+  - 動画音声のアップロード・解析・評価保存
+- /api/set-evaluation
+  - 評価を保存
