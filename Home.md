@@ -2,7 +2,7 @@ Welcome to the F_2105 wiki!
 
 ## やること
 - 発表資料作成
-  - デモ動画で何を見せるか
+  - デモ動画で何を見せるか (✅)
 - 機械学習
   - 表情検知
 - UI/UX改善
@@ -15,10 +15,10 @@ Welcome to the F_2105 wiki!
 - (できれば)デプロイ
   - Heroku or AWS
 - (できれば)CI構築
-  - linter, formatterの導入
+  - linter, formatterの導入 (✅)
   - APIテストの記述
-  - GitHubActionsの利用
-- (できれば)ニュースが人事ごとに区別されていない問題の解決
+  - GitHubActionsの利用 (✅)
+- (できれば)ニュースが人事ごとに区別されていない問題の解決 (✅)
 - (できれば)ウェブページ上からミーティング作成
 
 ## 開発ルール
