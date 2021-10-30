@@ -30,3 +30,5 @@ Welcome to the F_2105 wiki!
 - [GitHub – Pull Requestをレビュー【コメントの書き方と修正依頼】](https://howpon.com/6351)
 - [Flaskでソースの変更を検知して、Webアプリを自動リロードする[Python Tips]](https://www.sukerou.com/2018/11/flaskwebpython-tips.html)
 - [【Slack + GitHub連携】issueコメントやプルリク通知をチャンネルに流して開発効率を加速させる](https://zenn.dev/unsoluble_sugar/articles/298c9728e01819db9f50)
+- [【Python】FlaskでHttpリクエストのパラメータを取得するには](https://migratory-worker.com/archives/4607)
+- [thisbejim / Pyrebase (PythonでFirebaseを扱える)](https://github.com/thisbejim/Pyrebase)
